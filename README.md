@@ -11,9 +11,7 @@
   <h1>🎉 Your Welcome! 🎉</h1>
   <h2>👑 Owner: @Zain_Red_YouTube</h2>
   <p>📅 Join Date: January 1, 2023</p>
-  <p>👁️ Player All View: <b id="views">0</b> | 1K | 1M</p>
   <p>Welcome to My Bloxd Shop!</p>
-
   <a href="https://bloxd.io" target="_blank">
     <button style="background:#00c853;color:white;border:0;padding:15px 30px;font-size:20px;border-radius:10px;cursor:pointer">▶️ PLAY BLOXD.IO</button>
   </a>
