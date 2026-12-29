@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="UTF-8">
-<title>Zaingamingplayer Bloxd io Update</title>
+<title>Zaingamingplayer Bloxd io Update</title> <img src="https://iili.io/wLqpCyd7.jpg" alt="wLqpCyd7.jpg" border="0"></a>
 </head>
 <body style="background:lime;margin:0;padding:20px;font-family:Arial">
 
