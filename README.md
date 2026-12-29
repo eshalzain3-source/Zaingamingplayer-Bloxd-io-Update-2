@@ -64,10 +64,12 @@ function sendMsg(){
   let gender = document.getElementById("gender").value;
   let msg = document.getElementById("msg").value;
   if(msg=="") return;
+  <img src="https://iili.io/XLc5PL7x.png" alt="XLc5PL7x.png" border="0">
   document.getElementById("chat").innerHTML += "<p><b>"+gender+" "+name+":</b> "+msg+"</p>";
   document.getElementById("msg").value="";
 }
 </script>
+<img src="https://iili.io/XLc5PL7x.png" alt="XLc5PL7x.png" border="0">
 
 </body>
 </html>
